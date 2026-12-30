@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>19 ans dans la peau | Event Gesundheit</title>
+  <meta name="description" content="Event Gesundheit, laboratoire dermatologique, fête ses 19 ans. Traversez la peau couche par couche, puis soufflez les bougies.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="logos-3d/logo-eg-transparent.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-layer="surface">
+
+  <p class="gauge" aria-hidden="true">
+    <span class="gauge-name">Surface</span>
+    <span class="gauge-depth">0 mm</span>
+  </p>
+
+  <main>
+    <!-- Surface, puis épiderme : l'incision s'ouvre au défilement -->
+    <section class="opening" id="surface">
+      <div class="stage">
+
+        <div class="under">
+          <div class="art" aria-hidden="true">
+            <svg class="layer" id="epi-back" data-speed="0.10" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"></svg>
+            <svg class="layer" id="epi-mid" data-speed="0.42" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"></svg>
+            <svg class="layer blur" id="epi-front" data-speed="0.95" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"></svg>
+          </div>
+          <div class="copy copy-epi">
+            <h2>Près de 250 peaux neuves</h2>
+            <p>L’épiderme se renouvelle en 28 jours environ. En 19 ans, le vôtre a donc changé près de 250 fois. Nous, nous sommes toujours là pour en prendre soin.</p>
+          </div>
+        </div>
+
+        <div class="half half-a">
+          <div class="half-in">
+            <img class="logo" src="logos-3d/logo-event-gesundheit-transparent.png" width="720" height="205" alt="Event Gesundheit, laboratoire dermatologique">
+            <h1><span class="num">19</span> <span class="line">ans dans la peau</span></h1>
+            <p class="intro">Event Gesundheit fête son anniversaire. Descendez, on traverse la peau ensemble.</p>
+          </div>
+        </div>
+        <div class="half half-b" aria-hidden="true">
+          <div class="half-in">
+            <img class="logo" src="logos-3d/logo-event-gesundheit-transparent.png" width="720" height="205" alt="">
+            <div class="h1"><span class="num">19</span> <span class="line">ans dans la peau</span></div>
+            <p class="intro">Event Gesundheit fête son anniversaire. Descendez, on traverse la peau ensemble.</p>
+          </div>
+        </div>
+
+        <div class="blade" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+    <section class="stratum derme" id="derme">
+      <svg class="junction" id="junction" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+      <div class="art" aria-hidden="true">
+        <svg class="layer" id="der-back" data-speed="0.32" viewBox="0 0 1600 1600" preserveAspectRatio="xMidYMid slice"></svg>
+        <svg class="layer" id="der-mid" data-speed="0.08" viewBox="0 0 1600 1600" preserveAspectRatio="xMidYMid slice"></svg>
+        <svg class="layer blur" id="der-front" data-speed="-0.30" viewBox="0 0 1600 1600" preserveAspectRatio="xMidYMid slice"></svg>
+      </div>
+      <div class="copy copy-derme">
+        <h2>Ce qui nous tient</h2>
+        <p>Dans le derme, le collagène donne la résistance et l’élastine la souplesse. Un laboratoire de 19 ans tient de la même façon, grâce à des gens solides qui savent s’adapter.</p>
+      </div>
+    </section>
+
+    <section class="stratum hypo" id="hypoderme">
+      <svg class="junction" id="junction-hypo" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+      <div class="art" aria-hidden="true">
+        <svg class="layer" id="hyp-back" data-speed="0.34" viewBox="0 0 1600 1600" preserveAspectRatio="xMidYMid slice"></svg>
+        <svg class="layer" id="hyp-mid" data-speed="0.06" viewBox="0 0 1600 1600" preserveAspectRatio="xMidYMid slice"></svg>
+        <svg class="layer blur" id="hyp-front" data-speed="-0.34" viewBox="0 0 1600 1600" preserveAspectRatio="xMidYMid slice"></svg>
+      </div>
+      <div class="copy copy-hypo">
+        <h2>Ce qui nous garde au chaud</h2>
+        <p>L’hypoderme amortit les chocs et conserve la chaleur. Pour nous, c’est vous&nbsp;: patients, dermatologues, pharmaciens, partenaires et collègues. Merci d’être là.</p>
+      </div>
+    </section>
+
+    <section class="fete" id="bougies" data-lit="true">
+      <div class="glow" data-speed="0.12" aria-hidden="true"></div>
+      <div class="fete-text" aria-live="polite">
+        <h2 id="fete-title">Dix-neuf bougies, à vous de souffler</h2>
+      </div>
+      <svg id="cake" viewBox="0 0 1000 450" role="img" aria-label="Un gâteau d’anniversaire en coupe de peau : épiderme, derme et hypoderme, avec 19 bougies"></svg>
+      <button type="button" id="blow">Souffler les bougies</button>
+    </section>
+  </main>
+
+  <footer>
+    <img src="logos-3d/logo-event-gesundheit-transparent.png" width="720" height="205" alt="Event Gesundheit, laboratoire dermatologique" loading="lazy">
+    <a href="#surface">Remonter à la surface</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
