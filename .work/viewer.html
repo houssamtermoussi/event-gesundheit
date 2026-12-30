@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Gesundheit – logos 3D</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { font: 15px/1.3 system-ui, sans-serif; color: #1b1c1f; background: #dfe2e6; }
+  body[data-bg="sombre"] { background: #6b7078; }
+  body[data-bg="damier"] { background: repeating-conic-gradient(#cfd2d6 0 25%, #eceef0 0 50%) 0 0 / 28px 28px; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+  canvas:active { cursor: grabbing; }
+  nav { position: fixed; left: 0; right: 0; bottom: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; pointer-events: none; padding: 0 12px; }
+  nav div { display: flex; background: #fff; border-radius: 8px; overflow: hidden; pointer-events: auto; box-shadow: 0 1px 4px #0003; }
+  button { font: inherit; color: inherit; border: 0; background: none; padding: 10px 14px; cursor: pointer; }
+  button:hover { background: #eceef0; }
+  button[aria-pressed="true"] { background: #b80410; color: #fff; }
+  button:focus-visible { outline: 2px solid #1b1c1f; outline-offset: -3px; }
+  .still { background: transparent !important; }
+  .still nav { display: none; }
+</style>
+</head>
+<body data-bg="clair">
+<canvas aria-label="Logo en 3D, faites glisser pour le tourner"></canvas>
+<nav>
+  <div role="group" aria-label="Logo"><button data-logo="eg" aria-pressed="true">Logo EG</button><button data-logo="ent" aria-pressed="false">Event Gesundheit</button></div>
+  <div role="group" aria-label="Fond"><button data-bg="clair" aria-pressed="true">Clair</button><button data-bg="sombre" aria-pressed="false">Sombre</button><button data-bg="damier" aria-pressed="false">Transparent</button></div>
+  <div><button id="png">Télécharger en PNG</button></div>
+</nav>
+<script>/*BUNDLE*/</script>
+</body>
+</html>
