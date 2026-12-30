@@ -1,5 +1,0 @@
-s=open('.work/trace.py').read()
-s=s.replace("sub[:162] = 0","sub[:162] = 0; sub[:, :200] = 0").replace("bar[162:] = 0","bar[162:] = 0; bar[:, :200] = 0")
-s=s.replace("np.where(band, np.clip((dark - 0.6) / 0.4, 0, 1), dark)","np.where(band & (x > 126), np.clip((dark - 0.6) / 0.4, 0, 1), dark)")
-s=s.replace("alphamax=1.0, opttol=0.4, blur=0.6","alphamax=0.95, opttol=1.2, blur=0.45").replace("def up(m, blur=0.6)","def up(m, blur)")
-open('.work/trace.py','w').write(s)
